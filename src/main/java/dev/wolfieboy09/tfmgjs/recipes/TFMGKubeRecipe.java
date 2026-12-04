@@ -38,7 +38,7 @@ public final class TFMGKubeRecipe extends KubeRecipe {
             "winding",              new Shape(range(2), range(0), range(1), range(0), false, false),
             "polarizing",           new Shape(range(1), range(0), range(1), range(0), false, false),
             "hot_blast",            new Shape(range(0), range(2), range(0), range(2), false, false),
-            "vat",                  new Shape(range(0, 4), range(0, 1), range(0, 3), range(0, 2), true, true)
+            "vat",                  new Shape(range(0, 4), range(0, 4), range(0, 4), range(0, 4), true, true)
     );
 
     @Override
